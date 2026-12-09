@@ -1,0 +1,19 @@
+{
+  "capturedAt": "2026-12-09T12:46:47.280Z",
+  "endpoint": "GET /api/v1/url-markdown",
+  "status": 200,
+  "response": {
+    "url": "https://plucklive.com/pricing",
+    "title": "Pluck | Ask the video. Buy what answers.",
+    "description": "Turn any Shopify or TikTok Shop URL into a 24/7 interactive AI video host with live Gemini voice replies, 9:16 TikTok MP4 export, and one-tap Buy Now.",
+    "canonical": null,
+    "price": null,
+    "currency": null,
+    "headings": [],
+    "markdown": "Pluck | Interactive AI Live Shopping Hosts",
+    "links": [],
+    "jsonLdTypes": [],
+    "wordCount": 7,
+    "latencyMs": 31
+  }
+}

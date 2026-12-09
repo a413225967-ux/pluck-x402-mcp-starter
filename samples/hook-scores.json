@@ -1,0 +1,57 @@
+{
+  "capturedAt": "2026-12-09T12:47:18.314Z",
+  "endpoint": "POST /api/tools/score-hook",
+  "results": [
+    {
+      "product": "Snail Mucin 96% Repair Essence",
+      "hook": "I put snail mucin on half my face for 14 nights and filmed it, so you can see the difference before you spend anything.",
+      "status": 200,
+      "response": {
+        "score": 2.43,
+        "verdict": "viral",
+        "probabilities": {
+          "0": 0.014030064369702664,
+          "1": 0.08108328614255836,
+          "2": 0.3661514761773426,
+          "3": 0.5387351733103964
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 159
+      }
+    },
+    {
+      "product": "8-in-1 Kitchen Gadget",
+      "hook": "This one kitchen tool replaced seven things in my drawer, and it costs less than the coffee I bought this morning.",
+      "status": 200,
+      "response": {
+        "score": 2.28,
+        "verdict": "strong",
+        "probabilities": {
+          "0": 0.0160291492686241,
+          "1": 0.10964766054978596,
+          "2": 0.4563392192794577,
+          "3": 0.4179839709021323
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 172
+      }
+    },
+    {
+      "product": "Linen Wide-Leg Trousers",
+      "hook": "I am 5 foot 3 and these trousers fit without a tailor, so here is the exact size I ordered and why.",
+      "status": 200,
+      "response": {
+        "score": 2.14,
+        "verdict": "strong",
+        "probabilities": {
+          "0": 0.024121945099750762,
+          "1": 0.15189230574109522,
+          "2": 0.48289229074124945,
+          "3": 0.34109345841790467
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 163
+      }
+    }
+  ]
+}

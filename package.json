@@ -1,0 +1,25 @@
+{
+  "name": "pluck-x402-mcp-starter",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Runnable starter for Pluck's 16 pay-per-call ecommerce APIs (x402 v2 on Base, MPP on Tempo) and its official Streamable HTTP MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node scripts/run-demo.mjs",
+    "mcp:print": "node scripts/print-mcp-config.mjs"
+  },
+  "keywords": [
+    "x402",
+    "mcp",
+    "ecommerce",
+    "shopify",
+    "tiktok-shop",
+    "ai-agents",
+    "pluck"
+  ],
+  "author": "a413225967-ux"
+}

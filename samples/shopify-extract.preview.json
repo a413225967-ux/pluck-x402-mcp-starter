@@ -1,0 +1,13 @@
+{
+  "capturedAt": "2026-12-09T12:47:08.047Z",
+  "endpoint": "GET /api/v1/shopify-extract",
+  "status": 429,
+  "response": {
+    "error": "Free /api/v1 preview limit (5 calls/day) reached.",
+    "x402Endpoint": "https://plucklive.com/api/x402/shopify-extract",
+    "payPerCallNote": "Call the matching /api/x402/* endpoint ($0.002-$0.05 via Base USDC x402 or Tempo MPP) with zero rate limits.",
+    "instantProKeyUrl": "https://plucklive.com/api/billing/instant?plan=pass",
+    "proPassOffer": "Or unlock an instant unlimited x-pluck-key for $5 one-time (zero subscription).",
+    "agentsHub": "https://plucklive.com/agents"
+  }
+}
